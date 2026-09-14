@@ -20,6 +20,16 @@ export const metadata: Metadata = {
   title: "Medeo Coffee — кофе, хот-доги и десерты с собой",
   description: "Medeo Coffee — маленькое место с большой душой. Кофе, хот-доги, десерты и сезонные новинки с собой.",
   keywords: ["Medeo Coffee", "кофе с собой", "хот-доги", "десерты", "городская кофейня", "спешелти кофе"],
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon.png", type: "image/png", sizes: "32x32" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: [
+      { url: "/icon-192.png" },
+    ],
+  },
   openGraph: {
     title: "Medeo Coffee — кофе, хот-доги и десерты с собой",
     description: "Маленькое место с большой душой. Городской кофейный спот с собой.",
