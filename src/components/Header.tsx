@@ -59,8 +59,8 @@ export default function Header() {
           <span className="font-display text-2xl md:text-3xl font-black tracking-tighter text-[#111111] leading-none">
             MEDEO
           </span>
-          <span className="font-display text-[8.5px] md:text-[9.5px] font-extrabold tracking-[0.22em] uppercase text-[#111111] mt-0.5">
-            КОФЕ С СОБОЙ
+          <span className="font-display text-[8.5px] md:text-[9.5px] font-extrabold tracking-[0.25em] uppercase text-[#111111] mt-0.5">
+            МОСКВА
           </span>
         </a>
 

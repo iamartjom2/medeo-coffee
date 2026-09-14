@@ -37,7 +37,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '30 / 60 мл',
     price: 'от 60 ₽',
-    image: '/images/hero/menu-espresso.png',
+    image: '/images/hero/menu-espresso.webp',
     prices: [
       { volume: '30 мл', price: '60 ₽' },
       { volume: '60 мл', price: '100 ₽' },
@@ -49,7 +49,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '250 / 350 / 450 мл',
     price: 'от 70 ₽',
-    image: '/images/hero/menu-americano.png',
+    image: '/images/hero/menu-americano.webp',
     prices: [
       { volume: '250 мл', price: '70 ₽' },
       { volume: '350 мл', price: '135 ₽' },
@@ -62,7 +62,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '250 / 350 / 450 мл',
     price: 'от 100 ₽',
-    image: '/images/hero/menu-cappuccino.png',
+    image: '/images/hero/menu-cappuccino.webp',
     featured: true,
     prices: [
       { volume: '250 мл', price: '100 ₽' },
@@ -76,7 +76,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '250 / 350 / 450 мл',
     price: 'от 100 ₽',
-    image: '/images/hero/menu-latte.png',
+    image: '/images/hero/menu-latte.webp',
     featured: true,
     prices: [
       { volume: '250 мл', price: '100 ₽' },
@@ -90,7 +90,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '250 / 350 / 450 мл',
     price: 'от 140 ₽',
-    image: '/images/hero/menu-flatwhite.png',
+    image: '/images/hero/menu-flatwhite.webp',
     featured: true,
     prices: [
       { volume: '250 мл', price: '140 ₽' },
@@ -104,7 +104,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '350 / 600 мл',
     price: 'от 413 ₽',
-    image: '/images/hero/menu-bumble.png',
+    image: '/images/hero/menu-bumble.webp',
     prices: [
       { volume: '350 мл', price: '413 ₽' },
       { volume: '600 мл', price: '449 ₽' },
@@ -117,7 +117,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '350 / 600 мл',
     price: 'от 479 ₽',
-    image: '/images/hero/menu-bumble-grapefruit.png',
+    image: '/images/hero/menu-bumble-grapefruit.webp',
     prices: [
       { volume: '350 мл', price: '479 ₽' },
       { volume: '600 мл', price: '511 ₽' },
@@ -130,7 +130,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '250 / 350 / 450 мл',
     price: 'от 95 ₽',
-    image: '/images/hero/menu-tea.png',
+    image: '/images/hero/menu-tea.webp',
     prices: [
       { volume: '250 мл', price: '95 ₽' },
       { volume: '350 мл', price: '150 ₽' },
@@ -143,7 +143,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '250 / 350 / 450 мл',
     price: 'от 115 ₽',
-    image: '/images/hero/menu-hot-chocolate.png',
+    image: '/images/hero/menu-hot-chocolate.webp',
     prices: [
       { volume: '250 мл', price: '115 ₽' },
       { volume: '350 мл', price: '160 ₽' },
@@ -157,7 +157,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'drinks',
     weight: '450 мл',
     price: '210 ₽',
-    image: '/images/hero/menu-lemonades.png',
+    image: '/images/hero/menu-lemonades.webp',
     prices: [
       { volume: '450 мл', price: '210 ₽' },
     ],
@@ -169,7 +169,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     name: 'Греческий дог',
     category: 'hotdogs',
     price: '229 ₽',
-    image: '/images/hotdogs/menu-greek-dog.png',
+    image: '/images/hotdogs/menu-greek-dog.webp',
     badge: 'ХИТ',
     featured: true,
   },
@@ -179,7 +179,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'hotdogs',
     price: '195 ₽',
     badge: 'ПИКАНТНЫЙ',
-    image: '/images/hotdogs/menu-mexican-dog.png',
+    image: '/images/hotdogs/menu-mexican-dog.webp',
     featured: true,
   },
   {
@@ -187,7 +187,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     name: 'Капрезе дог',
     category: 'hotdogs',
     price: '217 ₽',
-    image: '/images/hotdogs/menu-italian-dog.png',
+    image: '/images/hotdogs/menu-italian-dog.webp',
     featured: true,
   },
   {
@@ -195,7 +195,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     name: 'Цезарь дог',
     category: 'hotdogs',
     price: '215 ₽',
-    image: '/images/hotdogs/menu-caesar-dog.png',
+    image: '/images/hotdogs/menu-caesar-dog.webp',
     featured: true,
   },
   {
@@ -203,7 +203,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     name: 'Хруст дог',
     category: 'hotdogs',
     price: '229 ₽',
-    image: '/images/hotdogs/menu-danish-dog.png',
+    image: '/images/hotdogs/menu-danish-dog.webp',
     featured: true,
   },
   {
@@ -211,28 +211,28 @@ export const MENU_ITEMS: MenuItemType[] = [
     name: 'Французский дог',
     category: 'hotdogs',
     price: '180 ₽',
-    image: '/images/hotdogs/menu-bavarian-dog.png',
+    image: '/images/hotdogs/menu-bavarian-dog.webp',
   },
   {
     id: 'uncle-stepa-dog',
     name: 'Дядя Степа дог',
     category: 'hotdogs',
     price: '139 ₽',
-    image: '/images/hotdogs/menu-american-dog.png',
+    image: '/images/hotdogs/menu-american-dog.webp',
   },
   {
     id: 'danish-dog',
     name: 'Датский дог',
     category: 'hotdogs',
     price: '185 ₽',
-    image: '/images/hotdogs/menu-fresh-dog.png',
+    image: '/images/hotdogs/menu-fresh-dog.webp',
   },
   {
     id: 'fresh-mresh-dog',
     name: 'Фреш Мреш дог',
     category: 'hotdogs',
     price: '205 ₽',
-    image: '/images/hotdogs/menu-cheese-dog.png',
+    image: '/images/hotdogs/menu-cheese-dog.webp',
   },
 
   // ДЕСЕРТЫ
@@ -241,7 +241,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     name: 'Чизкейк Нью-Йорк',
     category: 'desserts',
     price: '179 ₽',
-    image: '/images/hero/menu-dessert-cheesecake-classic.png',
+    image: '/images/hero/menu-dessert-cheesecake-classic.webp',
     featured: true,
   },
   {
@@ -250,7 +250,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     description: 'с шоколадом, карамелью и орехами',
     category: 'desserts',
     price: '199 ₽',
-    image: '/images/hero/menu-dessert-choco-pecan-cheesecake.png',
+    image: '/images/hero/menu-dessert-choco-pecan-cheesecake.webp',
     featured: true,
   },
   {
@@ -259,7 +259,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     description: 'карамельно-ореховая',
     category: 'desserts',
     price: '199 ₽',
-    image: '/images/hero/hero-caramel-tarts.png',
+    image: '/images/hero/hero-caramel-tarts.webp',
     featured: true,
   },
   {
@@ -268,7 +268,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     description: 'с карамелью и фундуком',
     category: 'desserts',
     price: '234 ₽',
-    image: '/images/hero/hero-brownie-stack.png',
+    image: '/images/hero/hero-brownie-stack.webp',
     featured: true,
   },
   {
@@ -278,7 +278,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'desserts',
     price: '215 ₽',
     badge: 'ХИТ ОСЕНИ',
-    image: '/images/hero/menu-dessert-sinocake-pecan.png',
+    image: '/images/hero/menu-dessert-sinocake-pecan.webp',
     featured: true,
   },
   {
@@ -288,14 +288,14 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'desserts',
     price: '235 ₽',
     badge: 'ХИТ ОСЕНИ',
-    image: '/images/hero/menu-dessert-apple-caramel-cheesecake.png',
+    image: '/images/hero/menu-dessert-apple-caramel-cheesecake.webp',
   },
   {
     id: 'sand-mini-pie',
     name: 'Песочный мини-пирог',
     category: 'desserts',
     price: '135 ₽',
-    image: '/images/hero/menu-dessert-almond-pie.png',
+    image: '/images/hero/menu-dessert-almond-pie.webp',
   },
   {
     id: 'pie-apple-caramel',
@@ -304,24 +304,38 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'desserts',
     price: '185 ₽',
     badge: 'ХИТ ОСЕНИ',
-    image: '/images/hero/menu-dessert-apple-caramel-pie.png',
+    image: '/images/hero/menu-dessert-apple-caramel-pie.webp',
   },
   {
     id: 'cake-tiramisu',
     name: 'Торт Тирамису',
     category: 'desserts',
     price: '195 ₽',
-    image: '/images/hero/menu-dessert-tiramisu.png',
+    image: '/images/hero/menu-dessert-tiramisu.webp',
   },
 
   // СЕЗОННОЕ МЕНЮ
+  {
+    id: 'pumpkin-latte',
+    name: 'Тыквенный латте',
+    category: 'autumn',
+    badge: 'ТОП ПРОДАЖ',
+    weight: '300 / 400 мл',
+    price: 'от 189 ₽',
+    image: '/images/hero/menu-pumpkin-latte.webp',
+    featured: true,
+    prices: [
+      { volume: '300 мл', price: '189 ₽' },
+      { volume: '400 мл', price: '225 ₽' },
+    ],
+  },
   {
     id: 'maple-cappuccino',
     name: 'Кленовый капучино',
     category: 'autumn',
     weight: '200 / 300 / 400 мл',
     price: 'от 160 ₽',
-    image: '/images/hero/menu-maple-cappuccino.png',
+    image: '/images/hero/menu-maple-cappuccino.webp',
     featured: true,
     prices: [
       { volume: '200 мл', price: '160 ₽' },
@@ -336,7 +350,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     badge: 'ХИТ СЕЗОНА',
     weight: '300 / 400 мл',
     price: 'от 175 ₽',
-    image: '/images/hero/menu-raspberry-cacao.png',
+    image: '/images/hero/menu-raspberry-cacao.webp',
     featured: true,
     prices: [
       { volume: '300 мл', price: '175 ₽' },
@@ -350,7 +364,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     badge: 'ТОП ПРОДАЖ',
     weight: '300 / 400 мл',
     price: 'от 189 ₽',
-    image: '/images/hero/menu-salted-caramel-latte.png',
+    image: '/images/hero/menu-salted-caramel-latte.webp',
     featured: true,
     prices: [
       { volume: '300 мл', price: '189 ₽' },
@@ -363,7 +377,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'autumn',
     weight: '300 / 400 мл',
     price: 'от 189 ₽',
-    image: '/images/hero/menu-choco-latte.png',
+    image: '/images/hero/menu-choco-latte.webp',
     featured: true,
     prices: [
       { volume: '300 мл', price: '189 ₽' },
@@ -376,7 +390,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     description: 'карамельно-ореховая',
     category: 'autumn',
     price: '199 ₽',
-    image: '/images/hero/hero-caramel-tarts.png',
+    image: '/images/hero/hero-caramel-tarts.webp',
     badge: 'СЕЗОННОЕ',
   },
   {
@@ -386,7 +400,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'autumn',
     price: '215 ₽',
     badge: 'ХИТ ОСЕНИ',
-    image: '/images/hero/menu-dessert-sinocake-pecan.png',
+    image: '/images/hero/menu-dessert-sinocake-pecan.webp',
   },
   {
     id: 'autumn-cheesecake-apple-caramel',
@@ -395,7 +409,7 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'autumn',
     price: '235 ₽',
     badge: 'ХИТ ОСЕНИ',
-    image: '/images/hero/menu-dessert-apple-caramel-cheesecake.png',
+    image: '/images/hero/menu-dessert-apple-caramel-cheesecake.webp',
   },
   {
     id: 'autumn-pie-apple-caramel',
@@ -404,6 +418,6 @@ export const MENU_ITEMS: MenuItemType[] = [
     category: 'autumn',
     price: '185 ₽',
     badge: 'ХИТ ОСЕНИ',
-    image: '/images/hero/menu-dessert-apple-caramel-pie.png',
+    image: '/images/hero/menu-dessert-apple-caramel-pie.webp',
   },
 ];

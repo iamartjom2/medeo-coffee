@@ -33,22 +33,10 @@ export default function Footer() {
     <footer className="w-full bg-[#111111] text-[#FAF8F5] pt-12 md:pt-16 pb-10 border-t border-[#FFC700]/20 font-sans relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
         
-        {/* TOP ROW: BRAND, NAVIGATION, GRAPHIC */}
+        {/* TOP ROW: NAVIGATION, GRAPHIC */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-8 pb-10">
-          {/* LEFT BRAND */}
-          <div className="flex flex-col items-center md:items-start text-center md:text-left">
-            <a href="#" className="flex flex-col justify-center select-none group">
-              <span className="font-display text-2xl md:text-3xl font-black tracking-tighter text-[#FFC700] leading-none">
-                MEDEO
-              </span>
-              <span className="font-display text-[8.5px] md:text-[9.5px] font-extrabold tracking-[0.22em] uppercase text-[#FAF8F5]/70 mt-0.5">
-                КОФЕ С СОБОЙ
-              </span>
-            </a>
-          </div>
-
-          {/* CENTER NAVIGATION */}
-          <nav className="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-8 gap-y-3 max-w-[310px] sm:max-w-none mx-auto text-center">
+          {/* NAVIGATION */}
+          <nav className="flex flex-wrap items-center justify-center md:justify-start gap-x-6 sm:gap-x-8 gap-y-3 text-center md:text-left">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.name}
@@ -62,9 +50,9 @@ export default function Footer() {
           </nav>
 
           {/* RIGHT DECORATIVE YELLOW LOGO */}
-          <div className="relative w-20 h-20 hidden md:block flex-shrink-0">
+          <div className="relative w-16 h-16 md:w-20 md:h-20 hidden md:block flex-shrink-0">
             <Image
-              src="/images/medeo-logo-yellow.png"
+              src="/images/medeo-logo-yellow.webp"
               alt="MEDEO Logo"
               fill
               className="object-contain drop-shadow-md hover:scale-105 transition-transform duration-300"

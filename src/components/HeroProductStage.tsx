@@ -10,7 +10,7 @@ export const HERO_DRINKS = [
     title: "КАРАМЕЛЬНЫЙ РАФ С САХАРОМ",
     subtitle: "Нежные взбитые сливки, домашняя карамель и двойной эспрессо",
     price: "240 ₽",
-    src: "/images/hero/hero-whipped-cup.png",
+    src: "/images/hero/hero-whipped-cup.webp",
     alt: "MEDEO Caramel Whipped Raf",
     badge: "ХИТ СЕЗОНА",
     tilt: -18,
@@ -21,7 +21,7 @@ export const HERO_DRINKS = [
     title: "АЙС МОККО СПЕШЕЛТИ",
     subtitle: "Освежающий эспрессо со льдом, шоколадный ганаш и сливочная пенка",
     price: "260 ₽",
-    src: "/images/hero/hero-iced-specialty.png",
+    src: "/images/hero/hero-iced-specialty.webp",
     alt: "MEDEO Iced Mocha Specialty",
     badge: "NEW COLD BREW",
     tilt: -16,
@@ -32,7 +32,7 @@ export const HERO_DRINKS = [
     title: "КЛАССИЧЕСКИЙ ЛАТТЕ АРТ",
     subtitle: "Шелковистая текстура свежего фермерского молока и 100% арабика",
     price: "210 ₽",
-    src: "/images/hero/hero-latte-cup.png",
+    src: "/images/hero/hero-latte-cup.webp",
     alt: "MEDEO Classic Latte Art",
     badge: "100% АРАБИКА",
     tilt: -18,
@@ -72,7 +72,7 @@ export default function HeroProductStage() {
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-0 lg:hidden overflow-visible">
         <div className="relative w-[360px] sm:w-[440px] md:w-[520px] aspect-[914/823] opacity-95">
           <Image
-            src="/images/hero/medeo insta 2.png"
+            src="/images/hero/medeo insta 2.webp"
             alt="MEDEO Brand Art Backdrop"
             fill
             sizes="(max-width: 640px) 360px, 440px"

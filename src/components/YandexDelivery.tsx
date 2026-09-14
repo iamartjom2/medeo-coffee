@@ -21,7 +21,7 @@ export default function YandexDelivery() {
             <div className="mb-4">
               <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden shadow-lg border border-[#FFC700]/30">
                 <Image
-                  src="/images/yandex-eats-badge.png"
+                  src="/images/yandex-eats-badge.webp"
                   alt="Яндекс Еда"
                   fill
                   unoptimized
@@ -64,7 +64,7 @@ export default function YandexDelivery() {
           >
             <div className="relative w-full aspect-[4/3] max-w-lg rounded-2xl overflow-hidden shadow-2xl border border-[#FAF8F5]/10">
               <Image
-                src="/images/yandex-bag.jpg"
+                src="/images/yandex-bag.webp"
                 alt="MEDEO Yandex Delivery Packaging"
                 fill
                 unoptimized
