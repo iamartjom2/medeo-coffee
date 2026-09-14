@@ -30,35 +30,38 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string, category?: string) => {
+  const scrollToSection = (e: React.MouseEvent<HTMLElement>, href: string, category?: string) => {
     e.preventDefault();
-    setMobileMenuOpen(false);
 
     if (category) {
       window.dispatchEvent(new CustomEvent("changeMenuCategory", { detail: category }));
     }
     
+    setMobileMenuOpen(false);
+
     const targetId = href.replace("#", "");
     const element = document.getElementById(targetId);
     if (element) {
-      const offset = 80;
-      const bodyRect = document.body.getBoundingClientRect().top;
-      const elementRect = element.getBoundingClientRect().top;
-      const elementPosition = elementRect - bodyRect;
-      const offsetPosition = elementPosition - offset;
+      setTimeout(() => {
+        const offset = 70;
+        const bodyRect = document.body.getBoundingClientRect().top;
+        const elementRect = element.getBoundingClientRect().top;
+        const elementPosition = elementRect - bodyRect;
+        const offsetPosition = elementPosition - offset;
 
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth"
-      });
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: "smooth"
+        });
+      }, 50);
     }
   };
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 select-none ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[#FFC700]/85 backdrop-blur-md shadow-sm py-3 border-b border-black/5"
+          ? "bg-[#FFC700]/90 backdrop-blur-md shadow-md py-3 border-b border-black/5"
           : "bg-transparent py-5"
       }`}
     >
@@ -74,7 +77,7 @@ export default function Header() {
           </span>
         </a>
 
-        {/* CENTER NAVIGATION */}
+        {/* CENTER NAVIGATION (DESKTOP) */}
         <nav className="hidden lg:flex items-center space-x-8">
           {NAV_LINKS.map((link) => (
             <a
@@ -99,9 +102,10 @@ export default function Header() {
 
         {/* MOBILE HAMBURGER BUTTON */}
         <button
+          type="button"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label="Toggle menu"
-          className="lg:hidden p-2 rounded-lg text-[#111111]"
+          className="lg:hidden p-2 rounded-xl bg-black/5 active:bg-black/10 text-[#111111] cursor-pointer"
         >
           {mobileMenuOpen ? <X className="w-7 h-7" /> : <MenuIcon className="w-7 h-7" />}
         </button>
@@ -112,26 +116,28 @@ export default function Header() {
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-[#FFC700]/95 backdrop-blur-md pt-4 pb-6 border-b border-[#111111]/20 overflow-hidden shadow-lg rounded-b-2xl mt-3"
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -10 }}
+            transition={{ duration: 0.2 }}
+            className="lg:hidden bg-[#FFC700] shadow-2xl rounded-b-3xl border-t border-black/10 mt-3 px-6 pt-3 pb-6 max-h-[85vh] overflow-y-auto"
           >
-            <div className="flex flex-col space-y-4 px-4">
+            <div className="flex flex-col space-y-1">
               {NAV_LINKS.map((link) => (
-                <a
+                <button
                   key={link.name}
-                  href={link.href}
+                  type="button"
                   onClick={(e) => scrollToSection(e, link.href, link.category)}
-                  className="font-display text-base font-bold text-[#111111]"
+                  className="w-full text-left py-3 px-3 rounded-2xl font-display text-lg font-black text-[#111111] hover:bg-black/5 active:bg-black/10 transition-colors flex items-center justify-between cursor-pointer select-none"
                 >
-                  {link.name}
-                </a>
+                  <span>{link.name}</span>
+                  <span className="text-[#111111]/30 text-sm font-sans">→</span>
+                </button>
               ))}
-              <div className="pt-3 border-t border-[#111111]/20 font-sans text-xs font-bold text-[#111111]">
-                <p className="font-extrabold mb-1">Режим работы:</p>
-                <p>Будни: 08:00 – 21:00</p>
-                <p>Выходные: 10:00 – 20:00</p>
+              <div className="pt-4 mt-2 border-t border-black/10 font-sans text-xs font-bold text-[#111111] px-3 space-y-1">
+                <p className="font-black">Режим работы:</p>
+                <p className="text-[#111111]/80">Будни: 08:00 – 21:00</p>
+                <p className="text-[#111111]/80">Выходные: 10:00 – 20:00</p>
               </div>
             </div>
           </motion.div>
