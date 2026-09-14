@@ -2,17 +2,28 @@
 
 import Image from "next/image";
 
-const NAV_LINKS = [
-  { name: "Напитки", href: "#menu" },
-  { name: "Хот-доги", href: "#menu" },
-  { name: "Десерты", href: "#menu" },
-  { name: "Сезонное меню", href: "#menu" },
+interface NavLink {
+  name: string;
+  href: string;
+  category?: string;
+}
+
+const NAV_LINKS: NavLink[] = [
+  { name: "Напитки", href: "#menu", category: "drinks" },
+  { name: "Хот-доги", href: "#menu", category: "hotdogs" },
+  { name: "Десерты", href: "#menu", category: "desserts" },
+  { name: "Сезонное меню", href: "#menu", category: "autumn" },
   { name: "О нас", href: "#about" },
 ];
 
 export default function Footer() {
-  const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+  const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string, category?: string) => {
     e.preventDefault();
+
+    if (category) {
+      window.dispatchEvent(new CustomEvent("changeMenuCategory", { detail: category }));
+    }
+
     const targetId = href.replace("#", "");
     const element = document.getElementById(targetId);
     if (element) {
@@ -41,7 +52,7 @@ export default function Footer() {
               <a
                 key={link.name}
                 href={link.href}
-                onClick={(e) => scrollToSection(e, link.href)}
+                onClick={(e) => scrollToSection(e, link.href, link.category)}
                 className="font-sans text-xs md:text-sm font-semibold text-[#FAF8F5]/80 hover:text-[#FFC700] transition-colors whitespace-nowrap"
               >
                 {link.name}

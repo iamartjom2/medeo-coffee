@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { MENU_ITEMS, CATEGORIES } from "@/data/menu";
 import MenuItem from "./MenuItem";
 import { motion, AnimatePresence } from "framer-motion";
@@ -8,6 +8,18 @@ import { motion, AnimatePresence } from "framer-motion";
 export default function MenuSection() {
   const [activeCategory, setActiveCategory] = useState<string>("hotdogs");
   const [showAll, setShowAll] = useState<boolean>(false);
+
+  useEffect(() => {
+    const handleCategoryEvent = (e: Event) => {
+      const customEvent = e as CustomEvent<string>;
+      if (customEvent.detail) {
+        setActiveCategory(customEvent.detail);
+        setShowAll(false);
+      }
+    };
+    window.addEventListener("changeMenuCategory", handleCategoryEvent);
+    return () => window.removeEventListener("changeMenuCategory", handleCategoryEvent);
+  }, []);
 
   const categoryItems = MENU_ITEMS.filter((item) => item.category === activeCategory);
   const visibleItems = showAll ? categoryItems : categoryItems.slice(0, 5);
