@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
+import FeedbackModal from "./FeedbackModal";
 
 interface NavLink {
   name: string;
@@ -17,6 +19,8 @@ const NAV_LINKS: NavLink[] = [
 ];
 
 export default function Footer() {
+  const [isFeedbackOpen, setIsFeedbackOpen] = useState(false);
+
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, href: string, category?: string) => {
     e.preventDefault();
 
@@ -97,6 +101,14 @@ export default function Footer() {
           {/* LEGAL LINKS & COPYRIGHT */}
           <div className="flex flex-col md:items-end space-y-1">
             <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-2 gap-y-1">
+              <button
+                type="button"
+                onClick={() => setIsFeedbackOpen(true)}
+                className="text-[#FFC700] hover:text-[#E6B200] font-medium hover:underline transition-colors text-left cursor-pointer"
+              >
+                Электронная книга жалоб и предложений
+              </button>
+              <span>·</span>
               <a href="#" className="hover:text-[#FAF8F5]/70 hover:underline transition-colors">
                 Политика конфиденциальности
               </a>
@@ -113,6 +125,12 @@ export default function Footer() {
         </div>
 
       </div>
+
+      <FeedbackModal
+        isOpen={isFeedbackOpen}
+        onClose={() => setIsFeedbackOpen(false)}
+      />
     </footer>
   );
 }
+
