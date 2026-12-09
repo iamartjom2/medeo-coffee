@@ -47,6 +47,34 @@
   background-size: 24px 24px;
 }
 
+/* Slow transparent snow texture, independent from the animated cup carousel */
+.hero-snowfall-sheet {
+  position: absolute;
+  inset: 0;
+  background-image: url('/images/hero/snowfall-overlay.png');
+  background-position: center;
+  background-size: max(100vw, 100vh) max(100vw, 100vh);
+  background-repeat: no-repeat;
+  opacity: 0.38;
+  animation: hero-snowfall 56s linear infinite;
+  will-change: transform;
+}
+
+.hero-snowfall-sheet--second {
+  animation-delay: -28s;
+}
+
+@keyframes hero-snowfall {
+  from { transform: translate3d(0, -100%, 0); }
+  to { transform: translate3d(0, 100%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-snowfall-sheet {
+    display: none;
+  }
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

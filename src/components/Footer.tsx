@@ -14,7 +14,7 @@ const NAV_LINKS: NavLink[] = [
   { name: "Напитки", href: "#menu", category: "drinks" },
   { name: "Хот-доги", href: "#menu", category: "hotdogs" },
   { name: "Десерты", href: "#menu", category: "desserts" },
-  { name: "Сезонное меню", href: "#menu", category: "autumn" },
+  { name: "Сезонное меню", href: "#menu", category: "seasonal" },
   { name: "О нас", href: "#about" },
 ];
 

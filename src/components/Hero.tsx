@@ -65,6 +65,12 @@ export default function Hero() {
         aria-hidden="true"
       />
 
+      {/* INDEPENDENT SNOW TEXTURE: BELOW THE CUP STAGE, WITH NO POINTER EVENTS */}
+      <div className="absolute inset-0 z-[5] overflow-hidden pointer-events-none" aria-hidden="true">
+        <div className="hero-snowfall-sheet hero-snowfall-sheet--first" />
+        <div className="hero-snowfall-sheet hero-snowfall-sheet--second" />
+      </div>
+
       <div className="max-w-7xl mx-auto px-6 md:px-12 my-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-8 items-center relative z-10">
         
         {/* CUP ANIMATION STAGE - LARGE & PROMINENT ON MOBILE (order-1), SECOND ON DESKTOP (lg:order-2) */}

@@ -14,7 +14,7 @@ const NAV_LINKS: NavLink[] = [
   { name: "Напитки", href: "#menu", category: "drinks" },
   { name: "Хот-доги", href: "#menu", category: "hotdogs" },
   { name: "Десерты", href: "#menu", category: "desserts" },
-  { name: "Сезонное меню", href: "#menu", category: "autumn" },
+  { name: "Сезонное меню", href: "#menu", category: "seasonal" },
   { name: "О нас", href: "#about" },
 ];
 
@@ -95,8 +95,8 @@ export default function Header() {
         <div className="hidden md:flex items-center space-x-4 pl-6 border-l border-[#111111]">
           <div className="font-sans text-[11px] md:text-xs font-bold text-[#111111] leading-tight">
             <p className="font-extrabold mb-0.5">Режим работы:</p>
-            <p className="opacity-90">Будни: 08:00 – 21:00</p>
-            <p className="opacity-90">Выходные: 10:00 – 20:00</p>
+            <p className="opacity-90">Будни: 08:00 – 20:00</p>
+            <p className="opacity-90">Выходные: 09:00 – 19:00</p>
           </div>
         </div>
 
@@ -136,8 +136,8 @@ export default function Header() {
               ))}
               <div className="pt-4 mt-2 border-t border-black/10 font-sans text-xs font-bold text-[#111111] px-3 space-y-1">
                 <p className="font-black">Режим работы:</p>
-                <p className="text-[#111111]/80">Будни: 08:00 – 21:00</p>
-                <p className="text-[#111111]/80">Выходные: 10:00 – 20:00</p>
+                <p className="text-[#111111]/80">Будни: 08:00 – 20:00</p>
+                <p className="text-[#111111]/80">Выходные: 09:00 – 19:00</p>
               </div>
             </div>
           </motion.div>

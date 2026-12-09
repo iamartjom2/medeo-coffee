@@ -92,8 +92,8 @@ export default function LocationSection() {
                 <div>
                   <p className="font-display text-xs font-extrabold uppercase text-[#111111]/60 mb-0.5">ЧАСЫ РАБОТЫ</p>
                   <p className="font-sans text-sm font-bold text-[#111111]">
-                    Будни: 08:00 – 21:00 <br />
-                    Выходные: 10:00 – 20:00
+                    Будни: 08:00 – 20:00 <br />
+                    Выходные: 09:00 – 19:00
                   </p>
                 </div>
               </div>
